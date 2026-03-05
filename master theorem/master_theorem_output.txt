@@ -1,0 +1,11 @@
+Recurrence: T(n) = 3T(n/2) + n^1
+
+Extracted Parameters:
+a = 3
+b = 2
+f(n) = n^1
+
+n^(log_b a) = n^1.5850
+
+Master Theorem Case: Case 1
+Final Time Complexity: O(n^1.5850)
